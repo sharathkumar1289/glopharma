@@ -1,0 +1,92 @@
+F:\power apps\Testing Apps\GlowPharma\GlowPharma\bin\Debug\net8.0\appsettings.Development.json
+F:\power apps\Testing Apps\GlowPharma\GlowPharma\bin\Debug\net8.0\appsettings.json
+F:\power apps\Testing Apps\GlowPharma\GlowPharma\bin\Debug\net8.0\GlowPharma.staticwebassets.runtime.json
+F:\power apps\Testing Apps\GlowPharma\GlowPharma\bin\Debug\net8.0\GlowPharma.staticwebassets.endpoints.json
+F:\power apps\Testing Apps\GlowPharma\GlowPharma\bin\Debug\net8.0\GlowPharma.exe
+F:\power apps\Testing Apps\GlowPharma\GlowPharma\bin\Debug\net8.0\GlowPharma.deps.json
+F:\power apps\Testing Apps\GlowPharma\GlowPharma\bin\Debug\net8.0\GlowPharma.runtimeconfig.json
+F:\power apps\Testing Apps\GlowPharma\GlowPharma\bin\Debug\net8.0\GlowPharma.dll
+F:\power apps\Testing Apps\GlowPharma\GlowPharma\bin\Debug\net8.0\GlowPharma.pdb
+F:\power apps\Testing Apps\GlowPharma\GlowPharma\obj\Debug\net8.0\GlowPharma.GeneratedMSBuildEditorConfig.editorconfig
+F:\power apps\Testing Apps\GlowPharma\GlowPharma\obj\Debug\net8.0\GlowPharma.AssemblyInfoInputs.cache
+F:\power apps\Testing Apps\GlowPharma\GlowPharma\obj\Debug\net8.0\GlowPharma.AssemblyInfo.cs
+F:\power apps\Testing Apps\GlowPharma\GlowPharma\obj\Debug\net8.0\GlowPharma.csproj.CoreCompileInputs.cache
+F:\power apps\Testing Apps\GlowPharma\GlowPharma\obj\Debug\net8.0\GlowPharma.MvcApplicationPartsAssemblyInfo.cache
+F:\power apps\Testing Apps\GlowPharma\GlowPharma\obj\Debug\net8.0\GlowPharma.RazorAssemblyInfo.cache
+F:\power apps\Testing Apps\GlowPharma\GlowPharma\obj\Debug\net8.0\GlowPharma.RazorAssemblyInfo.cs
+F:\power apps\Testing Apps\GlowPharma\GlowPharma\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+F:\power apps\Testing Apps\GlowPharma\GlowPharma\obj\Debug\net8.0\scopedcss\bundle\GlowPharma.styles.css
+F:\power apps\Testing Apps\GlowPharma\GlowPharma\obj\Debug\net8.0\scopedcss\projectbundle\GlowPharma.bundle.scp.css
+F:\power apps\Testing Apps\GlowPharma\GlowPharma\obj\Debug\net8.0\staticwebassets.build.json
+F:\power apps\Testing Apps\GlowPharma\GlowPharma\obj\Debug\net8.0\staticwebassets.development.json
+F:\power apps\Testing Apps\GlowPharma\GlowPharma\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+F:\power apps\Testing Apps\GlowPharma\GlowPharma\obj\Debug\net8.0\staticwebassets\msbuild.GlowPharma.Microsoft.AspNetCore.StaticWebAssets.props
+F:\power apps\Testing Apps\GlowPharma\GlowPharma\obj\Debug\net8.0\staticwebassets\msbuild.GlowPharma.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+F:\power apps\Testing Apps\GlowPharma\GlowPharma\obj\Debug\net8.0\staticwebassets\msbuild.build.GlowPharma.props
+F:\power apps\Testing Apps\GlowPharma\GlowPharma\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.GlowPharma.props
+F:\power apps\Testing Apps\GlowPharma\GlowPharma\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.GlowPharma.props
+F:\power apps\Testing Apps\GlowPharma\GlowPharma\obj\Debug\net8.0\staticwebassets.pack.json
+F:\power apps\Testing Apps\GlowPharma\GlowPharma\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+F:\power apps\Testing Apps\GlowPharma\GlowPharma\obj\Debug\net8.0\GlowPharma.dll
+F:\power apps\Testing Apps\GlowPharma\GlowPharma\obj\Debug\net8.0\refint\GlowPharma.dll
+F:\power apps\Testing Apps\GlowPharma\GlowPharma\obj\Debug\net8.0\GlowPharma.pdb
+F:\power apps\Testing Apps\GlowPharma\GlowPharma\obj\Debug\net8.0\GlowPharma.genruntimeconfig.cache
+F:\power apps\Testing Apps\GlowPharma\GlowPharma\obj\Debug\net8.0\ref\GlowPharma.dll
+D:\Live Projects\Kiran\GlowPharma\GlowPharma\bin\Debug\net8.0\appsettings.Development.json
+D:\Live Projects\Kiran\GlowPharma\GlowPharma\bin\Debug\net8.0\appsettings.json
+D:\Live Projects\Kiran\GlowPharma\GlowPharma\bin\Debug\net8.0\GlowPharma.staticwebassets.runtime.json
+D:\Live Projects\Kiran\GlowPharma\GlowPharma\bin\Debug\net8.0\GlowPharma.staticwebassets.endpoints.json
+D:\Live Projects\Kiran\GlowPharma\GlowPharma\bin\Debug\net8.0\GlowPharma.exe
+D:\Live Projects\Kiran\GlowPharma\GlowPharma\bin\Debug\net8.0\GlowPharma.deps.json
+D:\Live Projects\Kiran\GlowPharma\GlowPharma\bin\Debug\net8.0\GlowPharma.runtimeconfig.json
+D:\Live Projects\Kiran\GlowPharma\GlowPharma\bin\Debug\net8.0\GlowPharma.dll
+D:\Live Projects\Kiran\GlowPharma\GlowPharma\bin\Debug\net8.0\GlowPharma.pdb
+D:\Live Projects\Kiran\GlowPharma\GlowPharma\obj\Debug\net8.0\GlowPharma.GeneratedMSBuildEditorConfig.editorconfig
+D:\Live Projects\Kiran\GlowPharma\GlowPharma\obj\Debug\net8.0\GlowPharma.AssemblyInfoInputs.cache
+D:\Live Projects\Kiran\GlowPharma\GlowPharma\obj\Debug\net8.0\GlowPharma.AssemblyInfo.cs
+D:\Live Projects\Kiran\GlowPharma\GlowPharma\obj\Debug\net8.0\GlowPharma.csproj.CoreCompileInputs.cache
+D:\Live Projects\Kiran\GlowPharma\GlowPharma\obj\Debug\net8.0\GlowPharma.MvcApplicationPartsAssemblyInfo.cache
+D:\Live Projects\Kiran\GlowPharma\GlowPharma\obj\Debug\net8.0\GlowPharma.RazorAssemblyInfo.cache
+D:\Live Projects\Kiran\GlowPharma\GlowPharma\obj\Debug\net8.0\GlowPharma.RazorAssemblyInfo.cs
+D:\Live Projects\Kiran\GlowPharma\GlowPharma\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\Live Projects\Kiran\GlowPharma\GlowPharma\obj\Debug\net8.0\scopedcss\bundle\GlowPharma.styles.css
+D:\Live Projects\Kiran\GlowPharma\GlowPharma\obj\Debug\net8.0\scopedcss\projectbundle\GlowPharma.bundle.scp.css
+D:\Live Projects\Kiran\GlowPharma\GlowPharma\obj\Debug\net8.0\staticwebassets.build.json
+D:\Live Projects\Kiran\GlowPharma\GlowPharma\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Live Projects\Kiran\GlowPharma\GlowPharma\obj\Debug\net8.0\staticwebassets.development.json
+D:\Live Projects\Kiran\GlowPharma\GlowPharma\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Live Projects\Kiran\GlowPharma\GlowPharma\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Live Projects\Kiran\GlowPharma\GlowPharma\obj\Debug\net8.0\GlowPharma.dll
+D:\Live Projects\Kiran\GlowPharma\GlowPharma\obj\Debug\net8.0\refint\GlowPharma.dll
+D:\Live Projects\Kiran\GlowPharma\GlowPharma\obj\Debug\net8.0\GlowPharma.pdb
+D:\Live Projects\Kiran\GlowPharma\GlowPharma\obj\Debug\net8.0\GlowPharma.genruntimeconfig.cache
+D:\Live Projects\Kiran\GlowPharma\GlowPharma\obj\Debug\net8.0\ref\GlowPharma.dll
+D:\Live Projects\Kiran\Glow_Pharma\GlowPharma\GlowPharma\bin\Debug\net8.0\appsettings.Development.json
+D:\Live Projects\Kiran\Glow_Pharma\GlowPharma\GlowPharma\bin\Debug\net8.0\appsettings.json
+D:\Live Projects\Kiran\Glow_Pharma\GlowPharma\GlowPharma\bin\Debug\net8.0\GlowPharma.staticwebassets.endpoints.json
+D:\Live Projects\Kiran\Glow_Pharma\GlowPharma\GlowPharma\bin\Debug\net8.0\GlowPharma.staticwebassets.runtime.json
+D:\Live Projects\Kiran\Glow_Pharma\GlowPharma\GlowPharma\bin\Debug\net8.0\GlowPharma.exe
+D:\Live Projects\Kiran\Glow_Pharma\GlowPharma\GlowPharma\bin\Debug\net8.0\GlowPharma.deps.json
+D:\Live Projects\Kiran\Glow_Pharma\GlowPharma\GlowPharma\bin\Debug\net8.0\GlowPharma.runtimeconfig.json
+D:\Live Projects\Kiran\Glow_Pharma\GlowPharma\GlowPharma\bin\Debug\net8.0\GlowPharma.dll
+D:\Live Projects\Kiran\Glow_Pharma\GlowPharma\GlowPharma\bin\Debug\net8.0\GlowPharma.pdb
+D:\Live Projects\Kiran\Glow_Pharma\GlowPharma\GlowPharma\obj\Debug\net8.0\GlowPharma.GeneratedMSBuildEditorConfig.editorconfig
+D:\Live Projects\Kiran\Glow_Pharma\GlowPharma\GlowPharma\obj\Debug\net8.0\GlowPharma.AssemblyInfoInputs.cache
+D:\Live Projects\Kiran\Glow_Pharma\GlowPharma\GlowPharma\obj\Debug\net8.0\GlowPharma.AssemblyInfo.cs
+D:\Live Projects\Kiran\Glow_Pharma\GlowPharma\GlowPharma\obj\Debug\net8.0\GlowPharma.csproj.CoreCompileInputs.cache
+D:\Live Projects\Kiran\Glow_Pharma\GlowPharma\GlowPharma\obj\Debug\net8.0\GlowPharma.MvcApplicationPartsAssemblyInfo.cache
+D:\Live Projects\Kiran\Glow_Pharma\GlowPharma\GlowPharma\obj\Debug\net8.0\GlowPharma.RazorAssemblyInfo.cache
+D:\Live Projects\Kiran\Glow_Pharma\GlowPharma\GlowPharma\obj\Debug\net8.0\GlowPharma.RazorAssemblyInfo.cs
+D:\Live Projects\Kiran\Glow_Pharma\GlowPharma\GlowPharma\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\Live Projects\Kiran\Glow_Pharma\GlowPharma\GlowPharma\obj\Debug\net8.0\scopedcss\bundle\GlowPharma.styles.css
+D:\Live Projects\Kiran\Glow_Pharma\GlowPharma\GlowPharma\obj\Debug\net8.0\scopedcss\projectbundle\GlowPharma.bundle.scp.css
+D:\Live Projects\Kiran\Glow_Pharma\GlowPharma\GlowPharma\obj\Debug\net8.0\staticwebassets.build.json
+D:\Live Projects\Kiran\Glow_Pharma\GlowPharma\GlowPharma\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Live Projects\Kiran\Glow_Pharma\GlowPharma\GlowPharma\obj\Debug\net8.0\staticwebassets.development.json
+D:\Live Projects\Kiran\Glow_Pharma\GlowPharma\GlowPharma\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Live Projects\Kiran\Glow_Pharma\GlowPharma\GlowPharma\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Live Projects\Kiran\Glow_Pharma\GlowPharma\GlowPharma\obj\Debug\net8.0\GlowPharma.dll
+D:\Live Projects\Kiran\Glow_Pharma\GlowPharma\GlowPharma\obj\Debug\net8.0\refint\GlowPharma.dll
+D:\Live Projects\Kiran\Glow_Pharma\GlowPharma\GlowPharma\obj\Debug\net8.0\GlowPharma.pdb
+D:\Live Projects\Kiran\Glow_Pharma\GlowPharma\GlowPharma\obj\Debug\net8.0\GlowPharma.genruntimeconfig.cache
+D:\Live Projects\Kiran\Glow_Pharma\GlowPharma\GlowPharma\obj\Debug\net8.0\ref\GlowPharma.dll

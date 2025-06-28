@@ -1,0 +1,244 @@
+﻿@using Microsoft.AspNetCore.Http
+@inject IHttpContextAccessor HttpContextAccessor
+@{
+    var userRole = HttpContextAccessor.HttpContext?.Session.GetString("UserRole");
+    var role = userRole?.ToUpperInvariant();
+    var userName = HttpContextAccessor.HttpContext?.Session.GetString("UserName");
+
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Glow Pharma</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link href="~/css/sbadmin_styles.css" rel="stylesheet" />
+    <link rel="stylesheet" href="~/GlowPharma.styles.css" asp-append-version="true" />
+    <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+    @RenderSection("Styles", required: false)
+
+
+
+
+
+</head>
+<body>
+    <nav class="sb-topnav navbar navbar-expand navbar-dark bg-dark px-3 d-flex justify-content-between align-items-center">
+        <!-- Left section: Brand + Sidebar toggle -->
+        <div class="d-flex align-items-center">
+
+            <!-- Brand -->
+            <a class="navbar-brand d-flex align-items-center m-0" href="#">
+                Glow Pharma
+                <img src="~/imgs/companylogo.png" class="img-fluid ms-2" style="width: 15%;" />
+            </a>
+
+            @*          <!-- Sidebar toggle button -->
+            <button class="btn btn-link btn-sm me-3" id="sidebarToggle">
+                <i class="fas fa-bars"></i>
+            </button> *@
+
+        </div>
+
+
+        <!-- Center section: Message -->
+        <div class="navbar-text mx-auto text-center">
+            Hello <strong>@userName</strong> | Dept: <i>@role</i>
+        </div>
+
+        <!-- Right section: Logout -->
+        <ul class="navbar-nav">
+            <li class="nav-item">
+                <a class="nav-link" href="#" onclick="confirmLogout(event)" title="Logout">
+                    <i class="fas fa-sign-out-alt fa-fw"></i>
+                </a>
+            </li>
+
+            <!--
+            <li class="nav-item dropdown">
+                <ul class="dropdown-menu dropdown-menu-end">
+                    <li><a class="dropdown-item" href="#">Settings</a></li>
+                    <li><a class="dropdown-item" href="#">Activity Log</a></li>
+                    <li><hr class="dropdown-divider" /></li>
+                    <li><a class="dropdown-item" asp-controller="User" asp-action="Logout">Logout</a></li>
+                </ul>
+            </li>
+            -->
+        </ul>
+    </nav>
+
+    <!-- Logout confirmation script -->
+    @*  <script>
+        function confirmLogout(event) {
+            event.preventDefault();
+            if (confirm("Are you sure you want to logout?")) {
+                window.location.href = '/User/Logout';
+            }
+        }
+    </script> *@
+
+    <script>
+        function confirmLogout(event) {
+            event.preventDefault();
+            const logoutModal = new bootstrap.Modal(document.getElementById('logoutModal'));
+            logoutModal.show();
+        }
+
+        function proceedLogout() {
+            window.location.href = '/User/Logout';
+        }
+    </script>
+
+
+
+    <div id="layoutSidenav">
+        <div id="layoutSidenav_nav">
+            <nav class="sb-sidenav accordion sb-sidenav-dark" id="sidenavAccordion">
+                <div class="sb-sidenav-menu" style="width:95%">
+                    <div class="nav">
+                        <div class="sb-sidenav-menu-heading">Core</div>
+                        <a class="nav-link" asp-controller="Home" asp-action="Dashboard">
+                            <div class="sb-nav-link-icon"><i class="fas fa-tachometer-alt"></i></div>Dashboard
+                        </a>
+
+                        @if (role == "WAREHOUSE")
+                        {
+                            <div class="sb-sidenav-menu-heading">Warehouse</div>
+                            <a class="nav-link collapsed" href="#" data-bs-toggle="collapse" data-bs-target="#navWarehouse">
+                                <div class="sb-nav-link-icon"><i class="fas fa-columns"></i></div>Warehouse
+                                <div class="sb-sidenav-collapse-arrow"><i class="fas fa-angle-down"></i></div>
+                            </a>
+                            <div class="collapse" id="navWarehouse">
+                                <nav class="sb-sidenav-menu-nested nav">
+                                    <a class="nav-link" href="/Warehouse/WarehouseData">New Material</a>
+                                    <a class="nav-link" href="#">Purchase Order</a>
+                                    <a class="nav-link" href="#">Consumption Store Dept</a>
+                                    <a class="nav-link" href="#">Prepare GRN</a>
+                                    <a class="nav-link" href="#">Status Material</a>
+                                    <a class="nav-link" href="#">RM/PM Issuance</a>
+                                    <a class="nav-link" href="#">Requision Slip</a>
+                                    <a class="nav-link" href="#">Dispens Batch No./AR No</a>
+                                    <a class="nav-link" href="#">MIS Report</a>
+                                </nav>
+                            </div>
+                        }
+                        else if (role == "QC")
+                        {
+                            <a class="nav-link" href="#"><div class="sb-nav-link-icon"><i class="fas fa-chart-area"></i></div>QC Reports</a>
+                        }
+                        else if (role == "PRODUCTION")
+                        {
+                            <a class="nav-link collapsed" href="#" data-bs-toggle="collapse" data-bs-target="#navProduction">
+                                <div class="sb-nav-link-icon"><i class="fas fa-industry"></i></div>Production
+                                <div class="sb-sidenav-collapse-arrow"><i class="fas fa-angle-down"></i></div>
+                            </a>
+                            <div class="collapse" id="navProduction">
+                                <nav class="sb-sidenav-menu-nested nav">
+                                    <a class="nav-link" href="#">Production Plans</a>
+                                    <a class="nav-link" href="#">Batch Requisition</a>
+                                    <a class="nav-link" href="#">Maintaining Products</a>
+                                    <a class="nav-link" href="#">Intimation to QC</a>
+                                    <a class="nav-link" href="#">Products Status</a>
+                                    <a class="nav-link" href="#">Maintain Batch Reports</a>
+                                    <a class="nav-link" href="#">In-process Params checking</a>
+                                    <a class="nav-link" href="#">Product Cost</a>
+                                </nav>
+                            </div>
+                        }
+                        else if (role == "QA")
+                        {
+                            <a class="nav-link" href="#"><div class="sb-nav-link-icon"><i class="fas fa-print"></i></div>QA Batch Printing</a>
+                        }
+                        else if (role == "BSR")
+                        {
+                            <a class="nav-link collapsed" href="#" data-bs-toggle="collapse" data-bs-target="#navBSR">
+                                <div class="sb-nav-link-icon"><i class="fas fa-warehouse"></i></div>BSR
+                                <div class="sb-sidenav-collapse-arrow"><i class="fas fa-angle-down"></i></div>
+                            </a>
+                            <div class="collapse" id="navBSR">
+                                <nav class="sb-sidenav-menu-nested nav">
+                                    <a class="nav-link" href="#">BSR Stock Product</a>
+                                    <a class="nav-link" href="#">Dispatch Product</a>
+                                    <a class="nav-link" href="#">All Statement MIS</a>
+                                </nav>
+                            </div>
+                        }
+                        else if (role == "PACKAGING")
+                        {
+                            <a class="nav-link collapsed" href="#" data-bs-toggle="collapse" data-bs-target="#navProduct">
+                                <div class="sb-nav-link-icon"><i class="fas fa-warehouse"></i></div>Packing
+                                <div class="sb-sidenav-collapse-arrow"><i class="fas fa-angle-down"></i></div>
+                            </a>
+                            <div class="collapse" id="navProduct">
+                                <nav class="sb-sidenav-menu-nested nav">
+                                    <a class="nav-link" href="#">Product Barcode</a>
+                                    <a class="nav-link" href="#">Batch Preparation</a>
+                                    <a class="nav-link" href="#">Intimation Products</a>
+                                    <a class="nav-link" href="#">Finish Products</a>
+                                    <a class="nav-link" href="#">In-process Checking</a>
+                                    <a class="nav-link" href="#">Daily Production Report</a>
+                                </nav>
+                            </div>
+                        }
+                        else if (role == "REGISTRATION")
+                        {
+                            <a class="nav-link collapsed" href="#" data-bs-toggle="collapse" data-bs-target="#navregistration">
+                                <div class="sb-nav-link-icon"><i class="fas fa-warehouse"></i></div>Registration
+                                <div class="sb-sidenav-collapse-arrow"><i class="fas fa-angle-down"></i></div>
+                            </a>
+                            <div class="collapse" id="navregistration">
+                                <nav class="sb-sidenav-menu-nested nav">
+                                    <a class="nav-link" href="/Registration/Vendor">Vendor</a>
+                                    <a class="nav-link" href="#">Products</a>
+                                </nav>
+                            </div>
+                        }
+                    </div>
+                </div>
+            </nav>
+        </div>
+
+        <div id="layoutSidenav_content">
+            <main>
+                @RenderBody()
+            </main>
+            <footer class="py-4 bg-light mt-auto">
+                <div class="container-fluid px-4">
+                    <div class="d-flex align-items-center justify-content-between small">
+                        <div class="text-muted">Copyright &copy; Glow Pharma 2023</div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+    
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    <script src="~/js/sbadmin_scripts.js"></script>
+    @RenderSection("Scripts", required: false)
+
+    <div class="modal fade" id="logoutModal" tabindex="-1" aria-labelledby="logoutModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-warning text-dark">
+                    <h5 class="modal-title" id="logoutModalLabel">Logout Confirmation</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    Are you sure you want to logout?
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">No</button>
+                    <button type="button" class="btn btn-danger" onclick="proceedLogout()">Yes</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+</body>
+</html>

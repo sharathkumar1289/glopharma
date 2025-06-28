@@ -1,0 +1,56 @@
+﻿@{
+    ViewData["Title"] = "Warehouse Information";
+}
+<div id="layoutSidenav_content">
+    <main class="container-fluid px-4 my-4">
+        <ol class="breadcrumb mb-3">
+            <li class="breadcrumb-item"><a asp-area="" asp-controller="Home" asp-action="Dashboard">Dashboard</a></li>
+            <li class="breadcrumb-item active">Warehouse Information</li>
+        </ol>
+        <div class="card mb-4">
+            <div class="card-header d-flex justify-content-between align-items-center">
+                <span><i class="fas fa-table me-1"></i> Warehouse</span>
+                <button class="btn btn-sm me-1"> <i class="fas fa-plus-square"></i></button>
+            </div>
+
+            <div class="table-responsive card-body">
+                <table id="customers" class="table table-bordered">
+                    <thead>
+                        <tr>
+                            <th>OrderID</th>
+                            <th>ProductName</th>
+                            <th>Quantity</th>
+                            <th>OrderDate</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="WarehouseTableBody"></tbody>
+                </table>
+            </div>
+
+        </div>
+    </main>
+</div>
+
+@section Scripts {
+    <script>
+        const apiBase = 'http://localhost:5201/api/Warehouse';
+                        document.addEventListener('DOMContentLoaded', loadWarehouseData);
+        async function loadWarehouseData() {
+        const res = await fetch(apiBase);
+            const data = await res.json();
+             const body = document.getElementById('WarehouseTableBody');
+         body.innerHTML = data.map(w => `
+                <tr>
+                    <td>${w.OrderID}</td><td><a href="${w.ProductName}" target="_blank">${w.Quantity}</a></td>
+                    <td>${w.OrderDate}</td>
+                    <td>
+                        <button class="btn btn-sm btn-outline-success me-1" onclick="editWarehouse(${w.OrderID})"><i class="fas fa-pen"></i></button>
+                        <button class="btn btn-sm btn-outline-danger" onclick="deleteWarehouse(${w.OrderID})"><i class="fas fa-trash"></i></button>
+                    </td>
+                </tr>`).join('');
+        }
+
+
+    </script>
+}
