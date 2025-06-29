@@ -9,6 +9,13 @@
     <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
 </head>
 <body class="bg-light" style="background-color:#7A7A7A;">
+    <div id="loginSpinner" class="text-center mt-3" style="display: none;">
+        <div class="spinner-border text-light" role="status">
+            <span class="visually-hidden">Loading...</span>
+        </div>
+    </div>
+
+
     <div class="container d-flex justify-content-center align-items-center min-vh-100">
         <div class="border p-4 bg-dark text-white rounded shadow-sm w-100" style="max-width: 500px;">
             <h2 class="text-center mb-4" style="color:chartreuse;">Sign into your account</h2>
@@ -29,7 +36,7 @@
     </div>
 
     <script src="~/lib/jquery/dist/jquery.min.js"></script>
-    <script>
+    @* <script>
         $('#loginForm').submit(function (e) {
             e.preventDefault();
 
@@ -46,6 +53,35 @@
                 alert("Server error: " + xhr.responseText);
             });
         });
+    </script> *@
+    <script>
+        $('#loginForm').submit(function (e) {
+            e.preventDefault();
+
+            // Show spinner
+            $('#loginSpinner').show();
+
+            // Disable the button
+            $('button[type="submit"]').prop('disabled', true).text('Logging in...');
+
+            $.post('/User/LoginUser', {
+                username: $('#inputFirstName').val(),
+                password: $('#inputPassword').val()
+            }, function (data) {
+                if (data.success) {
+                    window.location.href = '/Home/Dashboard';
+                } else {
+                    alert(data.message || "Login failed");
+                }
+            }).fail(function (xhr) {
+                alert("Server error: " + xhr.responseText);
+            }).always(function () {
+                // Hide spinner and re-enable button
+                $('#loginSpinner').hide();
+                $('button[type="submit"]').prop('disabled', false).text('Login');
+            });
+        });
     </script>
+
 </body>
 </html>

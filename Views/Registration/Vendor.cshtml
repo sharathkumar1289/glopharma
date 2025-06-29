@@ -12,34 +12,24 @@
             padding-left: 260px;
             transition: padding-left 0.3s ease;
         }
-
-        #layoutSidenav.sidenav-toggled #layoutSidenav_content main.container-fluid {
-            padding-left: 70px !important;
-        }
-
         #layoutSidenav_content {
             min-width: 100%;
         }
-
         #customers td, #customers th {
             padding: 10px;
             font-size: 12px;
             text-align: center;
         }
-
         #customers tr:nth-child(even) {
             background: #f2f2f2;
         }
-
         #customers tr:hover {
             background: #ddd;
         }
-
         #customers th {
             background: #ddd;
             color: #000;
         }
-
         .card-header {
             display: flex;
             justify-content: space-between;
@@ -47,7 +37,6 @@
             background-color: #f8f9fa;
             font-weight: 600;
         }
-
         .card-body {
             overflow-x: auto;
         }
@@ -57,7 +46,7 @@
 <div id="layoutSidenav_content">
     <main class="container-fluid px-4 my-4">
         <ol class="breadcrumb mb-3">
-            <li class="breadcrumb-item"><a asp-area="" asp-controller="Home" asp-action="Dashboard">Dashboard</a></li>
+            <li class="breadcrumb-item"><a asp-controller="Home" asp-action="Dashboard">Dashboard</a></li>
             <li class="breadcrumb-item active">Vendor Information</li>
         </ol>
 
@@ -70,18 +59,8 @@
                 <table id="customers" class="table table-bordered table-hover">
                     <thead>
                         <tr>
-                            <th>Name</th>
-                            <th>Website</th>
-                            <th>Comp No</th>
-                            <th>Vat No</th>
-                            <th>Currency</th>
-                            <th>Bank</th>
-                            <th>Ass</th>
-                            <th>EHS</th>
-                            <th>Sub-Contra</th>
-                            <th>EHSQ</th>
-                            <th>Country</th>
-                            <th>Actions</th>
+                            <th>Name</th><th>Website</th><th>Comp No</th><th>Vat No</th><th>Currency</th>
+                            <th>Bank</th><th>Ass</th><th>EHS</th><th>Sub-Contra</th><th>EHSQ</th><th>Country</th><th>Actions</th>
                         </tr>
                     </thead>
                     <tbody id="vendorTableBody"></tbody>
@@ -93,63 +72,49 @@
 
 <!-- Modal -->
 <div class="modal fade" id="vendorModal" tabindex="-1" aria-hidden="true">
-    <div class="modal-dialog modal-lg">
+    <div class="modal-dialog modal-xl">
         <div class="modal-content">
             <form id="vendorForm">
-                <div class="modal-header">
+                <div class="modal-header bg-success text-white">
                     <h5 class="modal-title" id="modalTitle">Add Vendor</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
                 </div>
                 <div class="modal-body row g-3">
-                    <input type="hidden" id="vendorID" />
-                    <div class="col-md-6">
-                        <label>Name</label>
-                        <input type="text" id="vendorName" class="form-control" />
-                    </div>
-                    <div class="col-md-6">
-                        <label>Company No</label>
-                        <input type="text" id="companyRegistrationNumber" class="form-control" />
-                    </div>
-                    <div class="col-md-6">
-                        <label>VAT No</label>
-                        <input type="text" id="vaTregistrationNumber" class="form-control" />
-                    </div>
-                    <div class="col-md-6">
-                        <label>Website</label>
-                        <input type="text" id="webSiteAddress" class="form-control" />
-                    </div>
-                    <div class="col-md-6">
-                        <label>Currency</label>
-                        <input type="text" id="currency" class="form-control" />
-                    </div>
-                    <div class="col-md-6">
-                        <label>Bank</label>
-                        <input type="text" id="bankName" class="form-control" />
-                    </div>
-                    <div class="col-md-4">
-                        <label>QA Cert</label><br />
-                        <input type="checkbox" id="qAcertificate" />
-                    </div>
-                    <div class="col-md-4">
-                        <label>EHS</label><br />
-                        <input type="checkbox" id="ehSpolicy" />
-                    </div>
-                    <div class="col-md-4">
-                        <label>Sub-Contractor</label><br />
-                        <input type="checkbox" id="ehsQsubcontractor" />
-                    </div>
-                    <div class="col-md-6">
-                        <label>EHSQ Contact</label>
-                        <input type="text" id="ehsqContactPerson" class="form-control" />
-                    </div>
-                    <div class="col-md-6">
-                        <label>Country</label>
-                        <input type="text" id="country" class="form-control" />
+                    const isEdit = vendor.vendorID > 0;
+                    <div class="col-md-6"><input type="text" id="vendorName" class="form-control" placeholder="Vendor Name" /></div>
+                    <div class="col-md-6"><input type="text" id="companyName" class="form-control" placeholder="Company Name" /></div>
+                    <div class="col-md-6"><input type="text" id="webSiteAddress" class="form-control" placeholder="Website" /></div>
+                    <div class="col-md-6"><input type="email" id="emailID" class="form-control" placeholder="Email ID" /></div>
+                    <div class="col-md-6"><input type="text" id="phoneNumber" class="form-control" placeholder="Phone Number" /></div>
+                    <div class="col-md-6"><input type="text" id="faxNumber" class="form-control" placeholder="Fax No" /></div>
+                    <div class="col-md-6"><input type="text" id="taxNumber" class="form-control" placeholder="Tax Number" /></div>
+                    <div class="col-md-6"><input type="text" id="companyRegistrationNumber" class="form-control" placeholder="Company Reg. No" /></div>
+                    <div class="col-md-6"><input type="text" id="vaTregistrationNumber" class="form-control" placeholder="VAT No" /></div>
+                    <div class="col-md-6"><input type="text" id="bankName" class="form-control" placeholder="Bank Name" /></div>
+                    <div class="col-md-6"><input type="text" id="bankBranch" class="form-control" placeholder="Bank Branch" /></div>
+                    <div class="col-md-6"><input type="text" id="bankAccountNumber" class="form-control" placeholder="Account Number" /></div>
+                    <div class="col-md-6"><input type="text" id="bankAccountName" class="form-control" placeholder="Account Holder" /></div>
+                    <div class="col-md-6"><input type="text" id="currency" class="form-control" placeholder="Currency" /></div>
+                    <div class="col-md-6"><input type="text" id="address1" class="form-control" placeholder="Address" /></div>
+                    <div class="col-md-6"><input type="text" id="address2" class="form-control" placeholder="Pin Code" /></div>
+                    <div class="col-md-6"><input type="text" id="city" class="form-control" placeholder="City" /></div>
+                    <div class="col-md-6"><input type="text" id="state" class="form-control" placeholder="State" /></div>
+                    <div class="col-md-6"><input type="text" id="country" class="form-control" placeholder="Country" /></div>
+                    <div class="col-md-6"><input type="text" id="contactNumber" class="form-control" placeholder="Contact Number" /></div>
+                    <div class="col-md-6"><input type="text" id="designation" class="form-control" placeholder="Designation" /></div>
+                    <div class="col-md-6"><input type="text" id="sortCode" class="form-control" placeholder="Sort Code" /></div>
+                    <div class="col-md-6"><input type="number" id="amount" class="form-control" placeholder="Amount" /></div>
+                    <div class="col-md-6"><input type="text" id="ehsqContactPerson" class="form-control" placeholder="EHSQ Contact" /></div>
+
+                    <div class="col-12 d-flex gap-3">
+                        <label><input type="checkbox" id="qAcertificate" /> QA Cert</label>
+                        <label><input type="checkbox" id="ehSpolicy" /> EHS</label>
+                        <label><input type="checkbox" id="ehsQsubcontractor" /> Sub-Contractor</label>
                     </div>
                 </div>
                 <div class="modal-footer">
                     <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-                    <button type="button" id="saveBtn" onclick="submitVendor()" class="btn btn-primary">Save</button>
+                    <button type="button" id="saveBtn" onclick="submitVendor()" class="btn btn-primary">Add</button>
                 </div>
             </form>
         </div>
@@ -157,84 +122,104 @@
 </div>
 
 @section Scripts {
-    <script>
-        const apiBase = 'http://localhost:5201/api/Vendor';
+<script>
+    const apiBase = 'http://localhost:5201/api/Vendor';
 
-        document.addEventListener('DOMContentLoaded', loadVendors);
+    document.addEventListener('DOMContentLoaded', loadVendors);
 
-        async function loadVendors() {
-            const res = await fetch(apiBase);
-            const data = await res.json();
-            const body = document.getElementById('vendorTableBody');
-            body.innerHTML = data.map(v => `
-                <tr>
-                    <td>${v.vendorName}</td><td><a href="${v.webSiteAddress}" target="_blank">${v.webSiteAddress}</a></td>
-                    <td>${v.companyRegistrationNumber}</td><td>${v.vaTregistrationNumber}</td>
-                    <td>${v.currency}</td><td>${v.bankName}</td>
-                    <td>${v.qAcertificate ? 'YES' : 'NO'}</td><td>${v.ehSpolicy ? 'YES' : 'NO'}</td>
-                    <td>${v.ehsQsubcontractor ? 'YES' : 'NO'}</td><td>${v.ehsqContactPerson}</td><td>${v.country}</td>
-                    <td>
-                        <button class="btn btn-sm btn-outline-success me-1" onclick="editVendor(${v.vendorID})"><i class="fas fa-pen"></i></button>
-                        <button class="btn btn-sm btn-outline-danger" onclick="deleteVendor(${v.vendorID})"><i class="fas fa-trash"></i></button>
-                    </td>
-                </tr>`).join('');
-        }
+    async function loadVendors() {
+        const res = await fetch(apiBase);
+        const data = await res.json();
+        const body = document.getElementById('vendorTableBody');
+        body.innerHTML = data.map(v => `
+            <tr>
+                <td>${v.vendorName}</td><td>${v.webSiteAddress}</td><td>${v.companyRegistrationNumber}</td>
+                <td>${v.vaTregistrationNumber}</td><td>${v.currency}</td><td>${v.bankName}</td>
+                <td>${v.qAcertificate ? 'YES' : 'NO'}</td><td>${v.ehSpolicy ? 'YES' : 'NO'}</td>
+                <td>${v.ehsQsubcontractor ? 'YES' : 'NO'}</td><td>${v.ehsqContactPerson}</td><td>${v.country}</td>
+                <td>
+                    <button class="btn btn-sm btn-outline-success" onclick="editVendor(${v.vendorID})"><i class="fas fa-pen"></i></button>
+                    <button class="btn btn-sm btn-outline-danger" onclick="deleteVendor(${v.vendorID})"><i class="fas fa-trash"></i></button>
+                </td>
+            </tr>`).join('');
+    }
 
-        function clearForm() {
-            document.getElementById('vendorForm').reset();
-            document.getElementById('vendorID').value = 0;
-        }
+    function clearForm() {
+        document.getElementById('vendorForm').reset();
+        document.getElementById('vendorID').value = 0;
+    }
 
         function showAddVendorModal() {
-            clearForm();
+            document.getElementById('VendorID').value = 0;
             document.getElementById('modalTitle').innerText = 'Add Vendor';
-            document.getElementById('saveBtn').style.display = 'inline-block';
+            document.getElementById('saveBtn').innerText = 'Add';
+            document.getElementById('vendorForm').reset();
             new bootstrap.Modal(document.getElementById('vendorModal')).show();
         }
 
-        async function editVendor(id) {
-            const res = await fetch(`${apiBase}/${id}`);
-            const v = await res.json();
-            for (let key in v) {
-                const input = document.getElementById(key);
-                if (input) {
-                    if (input.type === 'checkbox') input.checked = v[key];
-                    else input.value = v[key];
-                }
+
+    async function editVendor(id) {
+        
+        const res = await fetch(`${apiBase}/${id}`);
+        const v = await res.json();
+        for (let key in v) {
+            const input = document.getElementById(key);
+            if (input) {
+                if (input.type === 'checkbox') input.checked = v[key];
+                else input.value = v[key];
             }
-            document.getElementById('modalTitle').innerText = 'Edit Vendor';
-            document.getElementById('saveBtn').style.display = 'inline-block';
-            new bootstrap.Modal(document.getElementById('vendorModal')).show();
         }
+        document.getElementById('modalTitle').innerText = 'Edit Vendor';
+        document.getElementById('saveBtn').innerText = 'Update';
+        new bootstrap.Modal(document.getElementById('vendorModal')).show();
+    }
 
-        function getVendorPayload() {
+                function getVendorPayload() {
             return {
-                vendorID: parseInt(document.getElementById('vendorID').value) || 0,
-                vendorName: document.getElementById('vendorName').value || '',
-                companyRegistrationNumber: document.getElementById('companyRegistrationNumber').value || '',
-                vaTregistrationNumber: document.getElementById('vaTregistrationNumber').value || '',
-                currency: document.getElementById('currency').value || '',
-                webSiteAddress: document.getElementById('webSiteAddress').value || '',
-                bankName: document.getElementById('bankName').value || '',
-                qAcertificate: document.getElementById('qAcertificate').checked,
-                ehSpolicy: document.getElementById('ehSpolicy').checked,
-                ehsQsubcontractor: document.getElementById('ehsQsubcontractor').checked,
-                ehsqContactPerson: document.getElementById('ehsqContactPerson').value || '',
-                country: document.getElementById('country').value || '',
-                isActive: true,
-                createdDate: new Date().toISOString()
+                VendorID: parseInt(document.getElementById('VendorID').value) || 0,
+                VendorName: document.getElementById('vendorName').value || '',
+                CompanyName: document.getElementById('companyName').value || '',
+                WebSiteAddress: document.getElementById('webSiteAddress').value || '',
+                EmailID: document.getElementById('emailID').value || '',
+                PhoneNumber: document.getElementById('phoneNumber').value || '',
+                FaxNumver: document.getElementById('faxNumber').value || '',
+                TaxNumber: document.getElementById('taxNumber').value || '',
+                CompanyRegistrationNumber: document.getElementById('companyRegistrationNumber').value || '',
+                VATregistrationNumber: document.getElementById('vaTregistrationNumber').value || '',
+                Currency: document.getElementById('currency').value || '',
+                BankName: document.getElementById('bankName').value || '',
+                BankBranch: document.getElementById('bankBranch').value || '',
+                BankAccountNumber: document.getElementById('bankAccountNumber').value || '',
+                BankAccountName: document.getElementById('bankAccountName').value || '',
+                Address1: document.getElementById('address1').value || '',
+                Address2: document.getElementById('address2').value || '',
+                City: document.getElementById('city').value || '',
+                State: document.getElementById('state').value || '',
+                Country: document.getElementById('country').value || '',
+                ContactNumber: document.getElementById('contactNumber').value || '',
+                Designation: document.getElementById('designation').value || '',
+                SortCode: document.getElementById('sortCode').value || '',
+                Amount: document.getElementById('amount').value || '0',
+                QAcertificate: document.getElementById('qAcertificate').checked,
+                EHSpolicy: document.getElementById('ehSpolicy').checked,
+                EHSQsubcontractor: document.getElementById('ehsQsubcontractor').checked,
+                EHSQContactPerson: document.getElementById('ehsqContactPerson').value || '',
+                IsActive: true,
+                CreatedDate: new Date().toISOString()
             };
         }
 
-        async function submitVendor() {
+
+
+         async function submitVendor() {
             const vendor = getVendorPayload();
-            const isEdit = vendor.vendorID > 0;
-            const url = isEdit ? `${apiBase}/${vendor.vendorID}` : apiBase;
+            const isEdit = vendor.VendorID > 0;
+            const url = isEdit ? `${apiBase}/${vendor.VendorID}` : apiBase;
             const method = isEdit ? 'PUT' : 'POST';
 
             try {
                 const res = await fetch(url, {
-                    method: method,
+                    method,
                     headers: { 'Content-Type': 'application/json' },
                     body: JSON.stringify(vendor)
                 });
@@ -244,6 +229,7 @@
                     throw new Error(`Failed: ${res.status} - ${errorText}`);
                 }
 
+                alert(isEdit ? 'Vendor updated successfully!' : 'Vendor added successfully!');
                 bootstrap.Modal.getInstance(document.getElementById('vendorModal')).hide();
                 loadVendors();
             } catch (e) {
@@ -251,10 +237,11 @@
             }
         }
 
-        function deleteVendor(id) {
-            if (!confirm('Delete this vendor?')) return;
-            fetch(`${apiBase}/${id}`, { method: 'DELETE' })
-                .then(res => res.ok ? loadVendors() : alert('Delete failed'));
-        }
-    </script>
+
+    function deleteVendor(id) {
+        if (!confirm('Delete this vendor?')) return;
+        fetch(`${apiBase}/${id}`, { method: 'DELETE' })
+            .then(res => res.ok ? loadVendors() : alert('Delete failed'));
+    }
+</script>
 }

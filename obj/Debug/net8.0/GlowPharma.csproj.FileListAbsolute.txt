@@ -90,3 +90,4 @@ D:\Live Projects\Kiran\Glow_Pharma\GlowPharma\GlowPharma\obj\Debug\net8.0\refint
 D:\Live Projects\Kiran\Glow_Pharma\GlowPharma\GlowPharma\obj\Debug\net8.0\GlowPharma.pdb
 D:\Live Projects\Kiran\Glow_Pharma\GlowPharma\GlowPharma\obj\Debug\net8.0\GlowPharma.genruntimeconfig.cache
 D:\Live Projects\Kiran\Glow_Pharma\GlowPharma\GlowPharma\obj\Debug\net8.0\ref\GlowPharma.dll
+D:\Live Projects\Kiran\Glow_Pharma\GlowPharma\GlowPharma\obj\Debug\net8.0\GlowPharma.sourcelink.json

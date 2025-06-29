@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GlowPharma")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+53c2470a0ad1004d18dd7c77ee978f5db09d1ee9")]
 [assembly: System.Reflection.AssemblyProductAttribute("GlowPharma")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GlowPharma")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

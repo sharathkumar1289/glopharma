@@ -5,6 +5,7 @@ wwwroot\js\login.js
 wwwroot\js\sbadmin_datatables-simple-demo.js
 wwwroot\js\sbadmin_scripts.js
 wwwroot\js\site.js
+wwwroot\js\Vendor.js
 wwwroot\js\Warehouse.js
 wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
 wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
